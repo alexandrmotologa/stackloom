@@ -82,7 +82,7 @@ StackLoom is an interactive Docker Compose topology visualizer, pre-flight linte
 ## 4. Repository & Directory Structure
 
 ```
-B:\workgit\stackloom\
+stackloom/
 ├── cmd\
 │   └── stackloom\
 │       └── main.go                 # Daemon entrypoint, CLI commands (serve, lint, graph, export)
